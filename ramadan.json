@@ -1,0 +1,8 @@
+{
+  "city": "Karachi",
+  "ramadan": [
+    { "day": 1, "sehri": "05:22 AM", "iftar": "06:41 PM" },
+    { "day": 2, "sehri": "05:21 AM", "iftar": "06:42 PM" },
+    { "day": 3, "sehri": "05:20 AM", "iftar": "06:43 PM" }
+  ]
+}
